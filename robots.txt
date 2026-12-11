@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duelistfollow.github.io/hunger-extraction-save-editor/sitemap.xml
